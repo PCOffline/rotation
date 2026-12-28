@@ -1,0 +1,14 @@
+# Signing: never commit
+*.jks
+*.keystore
+keystore.properties
+app/keystore/
+
+# Build outputs
+app/build/
+*.apk
+*.aab
+*.dex
+.gradle/
+local.properties
+*.args
