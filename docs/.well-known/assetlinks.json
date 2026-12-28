@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.rotation.next",
+      "sha256_cert_fingerprints": ["C8:04:01:09:7E:14:E2:87:0C:7F:C9:72:4D:54:9D:EC:B4:95:C3:F4:F3:BE:92:89:62:B5:E9:69:C3:71:9A:24"]
+    }
+  }
+]
